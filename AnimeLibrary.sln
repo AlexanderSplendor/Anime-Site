@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimeLibrary.Domain", "AnimeLibrary.Domain\AnimeLibrary.Domain.csproj", "{3E4526F4-6D12-49AC-9537-57B8755D80EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimeLibrary.Application", "AnimeLibrary.Application\AnimeLibrary.Application.csproj", "{277824F9-26DD-45A9-AA26-90188201B491}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimeLibrary.Infrastructure", "AnimeLibrary.Infrastructure\AnimeLibrary.Infrastructure.csproj", "{231FC566-20D7-406A-A157-BD329C05A388}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimeLibrary.API", "AnimeLibrary.API\AnimeLibrary.API.csproj", "{26A21000-FBC4-4AFB-ABD3-CBCB46BB8F53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E4526F4-6D12-49AC-9537-57B8755D80EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E4526F4-6D12-49AC-9537-57B8755D80EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E4526F4-6D12-49AC-9537-57B8755D80EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E4526F4-6D12-49AC-9537-57B8755D80EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{277824F9-26DD-45A9-AA26-90188201B491}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{277824F9-26DD-45A9-AA26-90188201B491}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{277824F9-26DD-45A9-AA26-90188201B491}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{277824F9-26DD-45A9-AA26-90188201B491}.Release|Any CPU.Build.0 = Release|Any CPU
+		{231FC566-20D7-406A-A157-BD329C05A388}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{231FC566-20D7-406A-A157-BD329C05A388}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{231FC566-20D7-406A-A157-BD329C05A388}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{231FC566-20D7-406A-A157-BD329C05A388}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26A21000-FBC4-4AFB-ABD3-CBCB46BB8F53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26A21000-FBC4-4AFB-ABD3-CBCB46BB8F53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26A21000-FBC4-4AFB-ABD3-CBCB46BB8F53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26A21000-FBC4-4AFB-ABD3-CBCB46BB8F53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C9D5C78-01CF-420C-A70D-CE0E15B5AB2A}
+	EndGlobalSection
+EndGlobal
